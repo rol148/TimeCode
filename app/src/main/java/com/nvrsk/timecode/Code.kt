@@ -79,7 +79,7 @@ fun ViginerCodeScreen() {
     Column(
         Modifier
             .fillMaxSize()
-            .padding(60.dp)
+            .padding(56.dp)
     ) {
         Row {
             TextField(
@@ -121,11 +121,11 @@ fun ViginerCodeScreen() {
                 )
             }
         }
-        Spacer(modifier = Modifier.height(8.dp))
+        Spacer(modifier = Modifier.height(4.dp))
         Row(Modifier.fillMaxWidth()) {
             FilledTonalButton(
                 onClick = { text = decrypt(text, date) },
-                modifier = Modifier,
+                modifier = Modifier.weight(1F),
                 shape = RoundedCornerShape(4.dp)
             ) {
                 Text("Расшифровать")
@@ -133,7 +133,7 @@ fun ViginerCodeScreen() {
             Spacer(modifier = Modifier.width(8.dp))
             FilledTonalButton(
                 onClick = { text = encrypt(text, date) },
-                modifier = Modifier,
+                modifier = Modifier.weight(1F),
                 shape = RoundedCornerShape(4.dp)
             ) {
                 Text("Зашифровать")
